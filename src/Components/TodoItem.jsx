@@ -3,11 +3,11 @@ import { useState } from 'react';
 
 const ShowPriority = ({priority}) =>{
     if(priority === "สำคัญ"){
-        return <div className='text-red-600 bg-red-300 text-sm p-2 rounded-md'> สำคัญ </div>
-    } else if (priority === "ธรรมดา"){
-        return <div className='text-yellow-600 bg-yellow-300 text-sm p-2 rounded-md'> ธรรมดา </div>
+        return <div className='text-red-700 bg-red-100 text-sm pt-0.5 pb-1.5 pl-2 pr-1.5 rounded-md'> สำคัญ </div>
+    } else if (priority === "ปานกลาง"){
+        return <div className='text-yellow-700 bg-yellow-100 text-sm pt-0.5 pb-1.5 pl-2 pr-1.5 rounded-md'>ปานกลาง</div>
     } else {
-        return <div className='text-indigo-600 bg-indigo-300 text-sm p-2 rounded-md '> ค่อยๆทำ </div>
+        return <div className='text-blue-700 bg-blue-100 text-sm pt-0.5 pb-1.5 pl-2 pr-1.5 rounded-md '> ธรรมดา </div>
     }
 }
 
@@ -28,10 +28,10 @@ const TodoItem = ({todo,index,onUpdate,onDelete}) => {
 
 
     return (
-        <div className='flex justify-between rounded-md bg-white p-2 items-center shadow-md border border-gray-400' >
-            <span className ={`px-5  ${todo.state ? "line-through text-gray-500" : ""}`} onClick = {handleToggle}> {todo.text} </span>
+        <div className='flex justify-between rounded-md bg-white p-3 items-center shadow-md border border-gray-400 gap-3' >
+            <div className ={`flex-3/5 flex px-7  ${todo.state && "line-through text-gray-500"}`} onClick = {handleToggle}> {todo.text} </div>
             <ShowPriority priority={todo.priority}/>
-            <button className='bg-red-600 text-white text-sm py-2 px-4 text-center rounded-md' onClick = {handleDelete} > ลบ </button>
+            <button className='bg-red-500 text-white text-md pl-3 pr-2.5 pt-0.5 pb-1.5 text-center rounded-md' onClick = {handleDelete} > ลบ </button>
 
 
         </div>

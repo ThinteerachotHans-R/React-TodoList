@@ -55,12 +55,12 @@ function App() {
 
   return (
     <>
-      <div className='bg-gray-300 flex flex-col min-h-screen mx-auto w-3xl gap-2'>
+      <div className='bg-gray-300 flex flex-col min-h-screen mx-auto w-2xl gap-4'>
         <Header/>
-        <AddTodo onAddTodo = {appendTodo}/>
-        <Summary todos = {filteredTodos}/>
-        <Filter onFilterChange = {handleFilterChange}/>
-        <TodoList todos={filteredTodos} onUpdate = {updateTodo} onDelete = {deleteTodo}/>
+        <AddTodo onAddTodo={appendTodo}/>
+        <Summary todos={filteredTodos}/>
+        <Filter onFilterChange={handleFilterChange}/>
+        <TodoList todos={filteredTodos} onUpdate={updateTodo} onDelete={deleteTodo}/>
       </div>
       
       

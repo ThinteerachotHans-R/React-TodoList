@@ -8,7 +8,7 @@ const Header = () => {
             <p className='text-sm font-medium text-gray-500'>สวัสดี Demo</p>
         </div>
         <div>
-            <button className='bg-red-600 p-2 text-white text-sm font-light rounded-md'> ออกจากระบบ </button>
+            <button className='bg-red-500 px-3.5 pt-1.5 pb-2.5 text-white text-md font-light rounded-md my-2.5'> ออกจากระบบ </button>
         </div>
     </div> 
   )

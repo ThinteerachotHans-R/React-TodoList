@@ -27,31 +27,31 @@ const Filter = ({onFilterChange}) => {
 
   const getButtonStyle = (selected, current) => {
     return selected === current
-      ? "p-2 bg-indigo-600 text-white text-lg rounded-md"
-      : "p-2 bg-gray-400 text-black text-lg rounded-md hover:bg-indigo-600 hover:text-white";
+      ? "px-3.5 py-2 bg-blue-500 text-white text-md rounded-sm"
+      : "px-3.5 py-2 bg-gray-400 text-black text-md rounded-sm hover:bg-blue-500 hover:text-white";
   };
 
 
   
   
   return (
-    <div className='flex flex-col bg-white rounded-md p-2 gap-2 '>
-        <div className='text-xl font-bold'>กรองรายการ</div>
+    <div className='flex flex-col bg-white rounded-md p-4 gap-3 '>
+        <div className=' text-md font-bold'>กรองรายการ</div>
         <div className='flex flex-col gap-2 '>
-            <div className='font-semibold text-lg text-gray-600'>สถานะ:</div>
+            <div className='font-semibold text-md text-gray-600'>สถานะ:</div>
             <div className='flex justify-start gap-2'>
                 <button className={getButtonStyle(statusFilter,"ทั้งหมด")} onClick = {() => setStatusFilter("ทั้งหมด")}>ทั้งหมด</button>
-                <button className={getButtonStyle(statusFilter,"เสร็จแล้ว")} onClick = {() => setStatusFilter("เสร็จแล้ว")}>เสร็จแล้ว</button>
                 <button className={getButtonStyle(statusFilter,"ยังไม่เสร็จ")} onClick = {() => setStatusFilter("ยังไม่เสร็จ")}>ยังไม่เสร็จ</button>
+                <button className={getButtonStyle(statusFilter,"เสร็จแล้ว")} onClick = {() => setStatusFilter("เสร็จแล้ว")}>เสร็จแล้ว</button>
             </div>
         </div>
         <div className='flex flex-col gap-2 '>
-            <div className='font-semibold text-lg text-gray-600'>ความสำคัญ:</div>
+            <div className='font-semibold text-md text-gray-600'>ความสำคัญ:</div>
             <div className='flex justify-start gap-2'> 
               <button className={getButtonStyle(priorityFilter,"ทั้งหมด")} onClick = {()=> {setPriorityFilter("ทั้งหมด")}}>ทั้งหมด</button>
               <button className={getButtonStyle(priorityFilter,"สำคัญ")}  onClick = {()=> {setPriorityFilter("สำคัญ")}}>สำคัญ</button>
+              <button className={getButtonStyle(priorityFilter,"ปานกลาง")}  onClick = {()=> {setPriorityFilter("ปานกลาง")}}>ปานกลาง</button>
               <button className={getButtonStyle(priorityFilter,"ธรรมดา")}  onClick = {()=> {setPriorityFilter("ธรรมดา")}}>ธรรมดา</button>
-              <button className={getButtonStyle(priorityFilter,"ค่อยๆทำ")}  onClick = {()=> {setPriorityFilter("ค่อยๆทำ")}}>ค่อยๆทำ</button>
 
             </div>
         </div>
