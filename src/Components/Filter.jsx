@@ -34,7 +34,7 @@ const Filter = ({onFilterChange}) => {
 
   
   return (
-    <div className='flex flex-col bg-white rounded-md p-4 gap-3 '>
+    <div className='flex flex-col bg-white rounded-[10px] p-4 gap-3 shadow-md'>
         <div className=' text-md font-bold'>กรองรายการ</div>
         <div className='flex flex-col gap-2 '>
             <div className='font-semibold text-md text-gray-600'>สถานะ:</div>

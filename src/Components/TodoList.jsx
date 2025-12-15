@@ -5,7 +5,7 @@ import TodoItem from './TodoItem.jsx';
 
 const TodoList = ({todos,onUpdate,onDelete}) => {
   return (
-    <div className='bg-white p-4 rounded-sm flex flex-col gap-3'>
+    <div className='bg-white p-4 rounded-[10px] flex flex-col gap-3 shadow-md'>
       <div className = "text-md">
         รายการงาน
       </div>  

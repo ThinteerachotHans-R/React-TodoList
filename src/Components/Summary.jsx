@@ -7,7 +7,7 @@ const Summary = ({todos}) => {
     const incomplete = total-completed;
   
     return (
-    <div className='flex flex-col bg-white  p-4 rounded-md '>
+    <div className='flex flex-col bg-white  p-4 rounded-[10px] shadow-md'>
         <div className='flex justify-evenly gap-3 items-center'>
             <div className=' text-center'>ทั้งหมด</div>
             <div className=' text-center'>เสร็จแล้ว</div>

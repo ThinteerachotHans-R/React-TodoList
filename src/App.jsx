@@ -55,7 +55,7 @@ function App() {
 
   return (
     <>
-      <div className='bg-gray-300 flex flex-col min-h-screen mx-auto w-2xl gap-4'>
+      <div className='bg-gray-100 flex flex-col min-h-screen mx-auto w-2xl gap-4'>
         <Header/>
         <AddTodo onAddTodo={appendTodo}/>
         <Summary todos={filteredTodos}/>

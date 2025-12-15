@@ -18,7 +18,7 @@ const PriorityButton = ({onSelect}) => {
   
   return (
     <div className='relative inline-block text-center'>
-      <button className='bg-white border border-gray-400 p-2.5 rounded-sm w-[61px] text-[10px] text-gray-700 hover:bg-gray-100'onClick = {()=>setOpen(!open)}>
+      <button className='bg-white border border-gray-400 p-2.5 rounded-sm  text-sm text-gray-700 hover:bg-gray-100'onClick = {()=>setOpen(!open)}>
         {selected} 
       </button>
       {open && (
